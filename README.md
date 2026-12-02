@@ -13,9 +13,7 @@ in its own words:
 | 1 | https://x.com/falkenfikran/status/2127955864711839934 | Dialed — 50M+ plays (2127627216611860688) |
 | 2 | https://x.com/falkenfikran/status/2127955931652886844 | Suika Watermelon Game — $25K (2127164702958498053) |
 | 3 | https://x.com/falkenfikran/status/2127955991329374529 | CiteSure — sold for $375K (2127569594709884952) |
-
-(A fourth quote, of the best-game-01 results post 2127165006102057234, is
-appended to POSTS.json before submission.)
+| 4 | https://x.com/falkenfikran/status/2127956070354329998 | best-game-01 results (2127165006102057234) |
 
 ## The program
 
