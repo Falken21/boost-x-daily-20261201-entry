@@ -1,5 +1,9 @@
 # Boost make.fun's newest posts on X — entry by @falken21
 
+[![make.fun · boost-x-daily-20261201-0600](https://make.fun/badge/boost-x-daily-20261201-0600.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![rank](https://make.fun/badge/boost-x-daily-20261201-0600/Falken21/boost-x-daily-20261201-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![reward](https://make.fun/badge/boost-x-daily-20261201-0600/Falken21/boost-x-daily-20261201-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+
 Entry for the make.fun bounty **boost-x-daily-20261201-0600**
 ("Boost make.fun's newest posts on X").
 
